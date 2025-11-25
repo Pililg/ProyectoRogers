@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Roger's</title>
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Icono de la página -->
+        <link rel="icon" href="img/logo.png">
+
+        <!-- jQuery -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Archivos de estilos y scripts personalizados -->
+        <link href="css/index.css" rel="stylesheet">
+        <script src="js/index.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+
+    </head>
+    <!-- Encabezado -->
+    <div>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(180deg, #33ccff 0%, #6600cc 100%);"> 
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <a class="navbar-brand ml-auto d-flex align-items-center" href="home.html">
+                    <img src="img/imglogo.png" alt="Logo Roger's" style="width: 65px; height: auto; margin-left: 700px;"></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item active"> <a class="nav-link" href="index.html">Inicio<span class="sr-only">(current)</span></a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#">Camisas</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#">Camisetas</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#">Busos</a> </li>
+                    </ul>
+                    <!-- Contenedor de búsqueda + íconos -->
+                    <div class="d-flex align-items-center justify-content-between" style="gap: 2px;">
+
+                        <!-- Buscador -->
+                        <form class="form-inline d-flex" style="gap: 5px;">
+                            <input class="form-control" type="search" placeholder="Search" aria-label="Ingresar Busqueda">
+                            <button class="btn btn-primary" type="submit">Buscar</button>
+                        </form>
+
+                        <!-- Íconos de usuario y carrito -->
+                        <div class="d-flex align-items-center" style="gap: 5px; margin-left: 5px;">
+                            <a href="login.html" class="text-white"><i class="fas fa-user fa-lg"></i></a>
+                            <a href="carrito.html" class="text-white"><i class="fas fa-shopping-cart fa-lg"></i></a>
+                        </div>
+
+                    </div>
+                </div>      
+        </nav>
+
+        <!-- PRODUCTO CON INFO A LA DERECHA -->
+        <div class="container mt-5">
+            <div class="row">
+                <!-- Imagen del producto -->
+                <div class="col-md-6 text-center">
+                    <img src="img/fantasma.png" alt="" class="img-fluid" style="max-width: 90%;">
+                </div>
+
+                <!-- Info del producto -->
+                <div class="col-md-6">
+                    <h4><strong>Camiseta Ghostbusters – Cazafantasmas</strong></h4>
+                    <p class="text-muted">REF: CMC 03424 V1</p>
+
+                    <h3 class="text-primary">$35.000 <span style="text-decoration: line-through; color: gray; font-size: 18px;">45.000</span></h3>
+
+
+                    <!-- Colores -->
+                    <p><strong>COLOR</strong></p>
+                    <div class="d-flex mb-3">
+                        <div class="rounded-circle me-2" style="width: 25px; height: 25px; background-color: #cce0a3;"></div>
+                        <div class="rounded-circle me-2" style="width: 25px; height: 25px; background-color: #6699cc;"></div>
+                        <div class="rounded-circle me-2" style="width: 25px; height: 25px; background-color: #f3c5e2;"></div>
+                    </div>
+
+                    <!-- Tallas -->
+                    <p><strong>TALLA</strong></p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <button class="btn btn-outline-dark btn-sm" >S</button>
+                        <button class="btn btn-outline-dark btn-sm">M</button>
+                        <button class="btn btn-outline-dark btn-sm">L</button>
+                        <button class="btn btn-outline-dark btn-sm">XL</button>
+                        <button class="btn btn-outline-dark btn-sm" >XXL</button>
+                    </div>
+
+                    <a href="#" class="btn btn-primary mb-2" style="width: 100%; background-color: #002f6c;">Guía de Tallas</a>
+
+                    <!-- Botones de compra -->
+                    <div class="d-flex mb-2">
+                        <button class="btn btn-dark me-2">Cant.</button>
+                        <button class="btn btn-warning text-white w-100"><strong>AGREGAR A LA BOLSA DE COMPRAS</strong></button>
+                    </div>
+                    <button class="btn btn-info text-white w-100"><strong>COMPRAR AHORA</strong></button>
+
+                    <!-- Descripción -->
+                    <div class="mt-4">
+                        <h5><strong>Descripción</strong></h5>
+                        <p style="text-align: justify;">
+                            ¡Atrévete a destacar con estilo y nostalgia!
+                            Esta camiseta está inspirada en el clásico ícono de los Cazafantasmas (Ghostbusters), perfecta para los amantes del cine retro y el buen diseño.
+                            Fabricada en algodón 100%, ofrece comodidad, suavidad y durabilidad.
+                            El estampado en vinilo textil blanco y azul fotoluminiscente brilla en la oscuridad, haciendo que el logo cobre vida cuando cae la noche.
+
+                            Ideal para quienes disfrutan de lo clásico con un toque moderno y divertido.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <footer class="mt-5 p-0 text-white text-center" style= "background:linear-gradient(180deg, #a84bd2 0%, #00d4ff 100%);">
+            <div class="container">
+
+                <!-- Redes Sociales -->
+                <div class="mb-2">
+                    <a href="https://www.facebook.com/camisasrogers" target="_blank" style="color: #1877f2; margin: 0 10px; font-size: 24px;">
+                        <i class="fab fa-facebook-square"></i>
+                    </a>
+                    <a href="https://www.instagram.com/camisasrogers?igsh=YjJ5Y2xmamtma20z" target="_blank" style="color: #e1306c; margin: 0 10px; font-size: 24px;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/6063497320" target="_blank" style="color: #25D366; margin: 0 10px; font-size: 24px;">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <!-- Información de contacto -->
+                <div class="row justify-content-center">
+
+                    <p>Atencion lun-vie 11:00 am a 8:00 pm / Direccion: Calle 74 B sur Nº13-59</p>
+
+                </div>  
+        </footer>
+        <footer class="mt-0 p-2 text-white text-center" style="background:linear-gradient(180deg, #33ccff 0%, #6600cc 100%); line-height: 0.5;">
+            <div class="container">
+                <p><strong>📞 Llámanos:</strong> 606 3497320</p>
+                <p><strong>📧 Escríbenos:</strong> camisasrogers@gmail.com</p>
+                <p>&copy; 2025 Camisas Roger's. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>     
+
+    </body>
+</html>
+

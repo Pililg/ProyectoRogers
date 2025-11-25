@@ -1,0 +1,26 @@
+.product-card:hover {
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      transform: scale(1.02);
+      transition: all 0.3s ease-in-out;
+      
+      .btn-login {
+    background: linear-gradient(90deg, #00c6ff, #0072ff); /* degradado */
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px; /* esquinas redondeadas */
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-login:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+    }
+
+
+
